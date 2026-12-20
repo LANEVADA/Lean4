@@ -41,7 +41,34 @@ nav:
   - Curriculum: curriculum.md
   - Part I — Foundations of Lean and Type Theory:
       - part-01/index.md
-      - Chapter 00 — Introduction to Formal Mathematics: chapter-00/index.md
+      - Chapter 00 — Introduction to Formal Mathematics:
+          - chapter-00/index.md
+          - 0.1 Mathematical Proofs and Formal Mathematics:
+              - chapter-00/lesson-01/index.md
+              - Exercises: chapter-00/lesson-01/exercises.md
+              - Solutions: chapter-00/lesson-01/solutions.md
+          - 0.2 Theorem Provers and Proof Assistants:
+              - chapter-00/lesson-02/index.md
+              - Exercises: chapter-00/lesson-02/exercises.md
+              - Solutions: chapter-00/lesson-02/solutions.md
+          - 0.3 Lean 4 Architecture:
+              - chapter-00/lesson-03/index.md
+              - Exercises: chapter-00/lesson-03/exercises.md
+              - Solutions: chapter-00/lesson-03/solutions.md
+          - 0.4 Lean, Elan, Lake and Mathlib:
+              - chapter-00/lesson-04/index.md
+              - Exercises: chapter-00/lesson-04/exercises.md
+              - Solutions: chapter-00/lesson-04/solutions.md
+          - 0.5 Basic Lean Workflow:
+              - chapter-00/lesson-05/index.md
+              - Exercises: chapter-00/lesson-05/exercises.md
+              - Solutions: chapter-00/lesson-05/solutions.md
+          - 0.6 First Formal Definitions and Theorems:
+              - chapter-00/lesson-06/index.md
+              - Exercises: chapter-00/lesson-06/exercises.md
+              - Solutions: chapter-00/lesson-06/solutions.md
+          - Mastery test: chapter-00/test.md
+          - Test solutions: chapter-00/test-solutions.md
       - Chapter 01 — Lean 4 Language Fundamentals: part-01/chapter-01/index.md
       - Chapter 02 — Dependent Type Theory: part-01/chapter-02/index.md
       - Chapter 03 — Mathematical Logic and Curry–Howard: part-01/chapter-03/index.md

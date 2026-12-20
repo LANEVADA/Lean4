@@ -1,5 +1,10 @@
 # Changelog
 
+## Chapter 00 — Self-study draft
+
+- Added six sections, separate exercise and solution pages, a cumulative test and a [verification guide](Lean4Academy/Chapter00/README.md).
+- Lean examples and solution proofs are checked separately from independent review of the mathematical prose.
+
 ## Curriculum v1.0 — Approved scope and sequence
 
 - Freeze the approved section numbers, titles, mathematical targets and global requirements in CURRICULUM.md and its website copy. Document Chapter 10 prerequisites and parallel study paths.

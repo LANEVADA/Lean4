@@ -1,6 +1,6 @@
 # Part I — Foundations of Lean and Type Theory
 
-Planned chapters
+Chapter 00 is available for self-study. The remaining chapters are planned.
 
 - [Chapter 00 — Introduction to Formal Mathematics](../chapter-00/index.md)
 - [Chapter 01 — Lean 4 Language Fundamentals](chapter-01/index.md)
