@@ -45,6 +45,12 @@ Each lesson needs objectives, prerequisites, motivation, definitions, precise st
 - Content Reviewed requires human review of mathematical accuracy and teaching quality, including exercises and solutions.
 - Only both together count as complete. Invalidate affected judgments after edits. A build cannot award Content Reviewed.
 
+## Mastery test templates
+
+Every new or revised chapter test requires synchronized student templates before the chapter is complete. Follow MyWork/README.md. Use only the official test page and question-only Test.lean. Never import or copy solutions, hints or answer links. Preserve wording, numbering, assumptions and all subparts. Maintain a reviewed question inventory and exact bare Lean signatures in scripts/mastery/ChapterNN.json. Inspect every new format before extending the generator. Use pending files for unpublished tests. Never invent problems.
+
+Run python3 -B scripts/mastery_templates.py and validate with python3 -B scripts/mastery_templates.py --check in a clean checkout. MkDocs also generates missing templates and upgrades untouched pending files. Inspect coverage, imports, namespaces and expected holes. Never overwrite, stage or publish personal responses. Only blank templates belong in Git. Keep MyWork outside the official Lean build. Unfinished student holes do not count as verified solutions.
+
 ## Verification and reporting
 
 Run lake build and explicitly run lake build MODULE for each affected module, including isolated ones. Use lake env lean FILE for fresh diagnostics. Check the website with .venv/bin/python -m pip check and .venv/bin/mkdocs build --strict. Check links, navigation, snippets and rendering. Inspect git --no-optional-locks status --short before reporting.

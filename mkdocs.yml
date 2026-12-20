@@ -9,6 +9,7 @@ theme:
     - scheme: slate
       toggle: {icon: material/weather-sunny, name: Light mode}
 plugins: [search]
+hooks: [scripts/mastery_templates.py]
 validation:
   links:
     anchors: warn
