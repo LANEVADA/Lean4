@@ -13,7 +13,7 @@ Trace a declaration from text to a checked expression. Predict the different ans
 3. **Kernel checking** checks the elaborated declaration against its type using the existing environment of declarations. For a theorem this includes checking the proposed proof.
 4. **Execution** serves a different purpose. Lean can compile executable definitions for evaluation. Asking for a computed answer does not add a theorem certifying the answer.
 
-These are responsibilities. A request to inspect a type need not run a program, and using computation during proof checking need not execute a compiled program.
+A **proof term** is the expression that justifies a proposition. Even when you write a tactic such as `rfl`, the kernel receives an expression to check. The compiler produces executable code. A type check can succeed without running the function.
 
 ## One function, three questions
 
@@ -31,7 +31,7 @@ Read `def` as introducing a name with a computational meaning. The first `Nat` d
 | `#eval next 4` | The value 5 |
 | `#print nextFour` | A proof of the equation, with reflexivity at its core |
 
-For the proof, unfolding `next` exposes $4+1$. Both sides compute to the same numeral. The kernel can check this even if we remove the line requesting evaluation.
+For the proof, unfolding `next` exposes $4+1$. Both sides compute to the same numeral. The kernel can check this even if we remove the line requesting evaluation. Conversely, deleting the theorem leaves the evaluation intact. That experiment separates the two kinds of evidence.
 
 ## Counterexample and misconception
 

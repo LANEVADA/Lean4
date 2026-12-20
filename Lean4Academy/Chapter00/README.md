@@ -2,6 +2,8 @@
 
 [Start the textbook](../../docs/chapter-00/index.md) · [Mastery test](../../docs/chapter-00/test.md)
 
+**Chapter status** — ready for consolidated academic review. **Code Verified** — yes. **Content Reviewed** — pending. No progression decision has been made.
+
 ## Learning objectives and status
 
 | Section | You should be able to | Code Verified | Content Reviewed |
@@ -13,7 +15,7 @@
 | 0.5 | Check a module and repair a proof without changing its claim | Yes | Pending |
 | 0.6 | Define a function and test the strength of its specification | Yes | Pending |
 
-All six exercises with formal targets and the final test use named propositions. Each Solutions module imports its Exercises module and proves exactly its task. TestSolution imports Test. The remaining questions require written reasoning. Finish all exercises and the test before advancing.
+All six exercises with formal targets and the final test use named propositions. Each Solutions module imports its Exercises module and proves exactly its task. TestSolution imports Test and checks both the comparison proof and a new implementation against the packing specification. The remaining questions require written reasoning. Finish all exercises and the test before advancing.
 
 ## Reproduce from the repository root
 
@@ -29,7 +31,7 @@ done
 .venv/bin/mkdocs build --strict
 ```
 
-Inspect the types, printed terms and axiom reports in the diagnostics. All 20 files compiled. The 14 theorem and 9 definition reports showed no axiom dependencies. The independent zero proof uses computation before inspecting the library statement. Lesson04's exercise explicitly reuses the local theorem.
+Inspect the types, printed terms and axiom reports in the diagnostics. All 20 files compiled. The 16 theorem and 11 definition reports showed no axiom dependencies. The independent zero proof uses computation before inspecting the library statement. Lesson04's exercise explicitly reuses the local theorem.
 
 ## Review handoff
 

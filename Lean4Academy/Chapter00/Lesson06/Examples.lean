@@ -13,6 +13,12 @@ theorem twiceZero : twice 0 = 0 := by
 theorem twiceEqual (a b : Nat) (h : a = b) : twice a = twice b := by
   exact congrArg twice h
 
+theorem twiceSpec (n : Nat) : twice n = n + n := by
+  rfl
+
+#check twiceSpec
+#print twiceSpec
+#print axioms twiceSpec
 #check twice
 #print twice
 #print axioms twice

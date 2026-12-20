@@ -1,5 +1,11 @@
 # Changelog
 
+## Chapter 00 — Consolidated review edition
+
+- Clarified the six sections and added a checked specification for doubling and an observed type mismatch for debugging practice.
+- Kept answers out of the initial build instructions and extended the test with a function implementation and universal proof.
+- Updated the chapter verification record. Independent academic review is pending.
+
 ## Chapter 00 — Self-study draft
 
 - Added six sections, separate exercise and solution pages, a cumulative test and a [verification guide](Lean4Academy/Chapter00/README.md).

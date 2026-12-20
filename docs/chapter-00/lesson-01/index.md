@@ -30,7 +30,16 @@ Find the line starting with `theorem` first. The surrounding module and namespac
 
 `Nat` is the type of natural numbers. The binder `(n : Nat)` asks for a proof valid with any such input. The colon after the binder introduces the claim. After `:= by`, the instruction `rfl` asks Lean to recognize the equality by computation and reflexivity. Lean's natural addition computes on its second argument, exactly the direction needed here.
 
-The evaluation displays 7. The final check of `rightZero 7` shows a proof of the particular equation. The general declaration is what licenses that specialization. The axiom report concerns the declaration's dependencies.
+Compare these two lines of output.
+
+```text
+7
+rightZero 7 : 7 + 0 = 7
+```
+
+The first is a number returned by evaluation. In the second, the expression to the left of the colon is a proof obtained by applying the general theorem to 7. The expression to the right is its type, the equation it proves. The command `#check` displays that type. It does not prove a new theorem.
+
+Try replacing 7 by 23 in both requests. Which line of the proof itself needs to change? None. The variable in the proof was arbitrary. This is how a single argument covers inputs you have never evaluated.
 
 ## Counterexample and misconception
 

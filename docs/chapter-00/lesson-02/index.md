@@ -31,6 +31,12 @@ The two parenthesized hypotheses give names to evidence. After `by`, Lean alread
 
 `exact` asks Lean to finish the current goal with the supplied expression. If the expression has the wrong type, the step fails. Inspect `#check Eq.trans` to locate the shared middle term. Ignore implicit parameters on a first reading.
 
+## Check the fit of a rule
+
+Read the application from the inside out. After the first input `hab`, the next comparison must start at $b$. Supplying `hbc` fills that gap and leaves the endpoints $a$ and $c$. Reversing the order would require the end of $b=c$ to match the start of $a=b$. The variables $c$ and $a$ are exactly the pair we are trying to relate.
+
+This separates two jobs. You **find** a suitable order by inspecting the endpoints. Lean **checks** the expression you chose against the target. A search tactic could have suggested the same expression, but the checking step would still be required.
+
 ## Counterexample and misconception
 
 Remove the second comparison. The values $a=b=2$ and $c=3$ satisfy the remaining premise and falsify the conclusion. No sound tactic can establish the unrestricted inference from that premise alone. Conversely, a tactic failing to find a proof does not show the goal is false. You may simply have supplied the comparisons in the wrong order.

@@ -42,6 +42,19 @@ The first command processes the source and displays diagnostics. The second buil
 
 To practice debugging, copy the example to a scratch file. Replace the expression following `exact` with just `h`. Predict the expected and supplied types. Run Lean on the copy, read the first diagnostic, restore the symmetry step and rerun. Keep the proposition fixed throughout.
 
+The first diagnostic from this experiment on Lean 4.37.1 reads, with the location omitted,
+
+```text
+error: Type mismatch
+  h
+has type
+  x = y
+but is expected to have type
+  y = x
+```
+
+Read the last equation first. It gives the destination. The earlier equation tells you what you supplied. Because exactly the endpoints changed places, symmetry is the appropriate repair. Lean may continue to print information after an error while recovering. Only accept the repaired file after the command succeeds.
+
 ## Counterexample and misconception
 
 With $x=3$ and $y=3$ both equations compute to the same thing. That special case hides the difference between a variable and a known numeral. For arbitrary $x,y$, a hypothesis equating them does not make their names interchangeable by computation. If you drop the hypothesis entirely, $x=0,y=1$ refutes the claim.

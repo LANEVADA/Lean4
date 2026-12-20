@@ -9,6 +9,12 @@ open Lesson06
 def finalTask : Prop :=
   ∀ a b c : Nat, a = b → c = b → twice a = twice c
 
+def packingSpec (pack : Nat → Nat) : Prop :=
+  ∀ n : Nat, pack n = (n + n) + 1
+
+#check packingSpec
+#print packingSpec
+#print axioms packingSpec
 #check finalTask
 #print finalTask
 #print axioms finalTask

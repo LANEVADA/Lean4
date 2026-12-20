@@ -30,6 +30,16 @@ git -C .lake/packages/mathlib rev-parse HEAD
 
 Look for Lean 4.37.1 and Mathlib v4.37.1 at `58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf`. Lake supplies the import search environment when you run `lake env lean`. A downloaded compiled module saves build time. Its presence alone says nothing about the truth of a new claim.
 
+## Locate a problem before changing the environment
+
+| First symptom | First check |
+| --- | --- |
+| Unexpected Lean version | Check the working directory and the selected toolchain. |
+| The Mathlib import fails | Check the package revision and whether Lake can find its compiled modules. |
+| Lean reports a mismatch at a proof step | Compare the supplied expression with the expected type. |
+
+Once the version and revision match, run `lake env lean Lean4Academy/Chapter00/Lesson04/Examples.lean`. Look for a natural-number equality and a function from real numbers to real numbers in the output.
+
 ## What does an import contribute?
 
 For any natural number, addition of zero makes no successor steps. The result is the starting number. We can check that argument by reduction, then inspect the library's statement.

@@ -21,7 +21,7 @@ For each section, predict the result on paper, run the example, then solve all t
 
 Each example is the complete source of a checked file. Its first lines organize names. The module header selects Lean's module system. An import makes earlier declarations available. A public import passes that access on to readers of the module. The public section and exposure annotation let later files use the declarations and compute with definitions. The namespace keeps names from different sections distinct. Concentrate first on the lines beginning with `def` or `theorem`.
 
-Run `lake build Lean4Academy.Chapter00.Lesson01.Solutions` to build the first dependency chain. Use `lake env lean Lean4Academy/Chapter00/Lesson01/Examples.lean` for the source diagnostics. Substitute the two-digit lesson number as you progress. In a scratch file, place imports first and use the full lesson namespace or open it before referring to `task`.
+Run `lake build Lean4Academy.Chapter00.Lesson01.Exercises` to build the first example and exercise without loading the solution. Use `lake env lean Lean4Academy/Chapter00/Lesson01/Examples.lean` for the source diagnostics. Substitute the two-digit lesson number as you progress. In a scratch file, place imports first and use the full lesson namespace or open it before referring to `task`.
 
 ## Try a proof on your own
 
@@ -37,10 +37,14 @@ Below the inspection commands, start a declaration with `theorem attempt : task 
 
 When a diagnostic appears, find the first line that Lean could not check. Compare your goal with what your last step supplies. Keep the exercise target unchanged. Try again before consulting the worked solution.
 
+## How to tell when you are ready
+
+For each section, explain the example without running it, find a case that breaks an overstrong claim, then check your own proof. If a check fails, write down the first diagnostic and the smallest change that fixes it. Use the [test](test.md) to check whether you can do this with a new specification.
+
 ## What has been checked?
 
 The Lean blocks verify specific declarations under the pinned environment. Explanations, counterexamples in prose and analogies are informal arguments subject to independent review. The kernel checks proof terms. The axiom report lists foundational dependencies. Neither determines whether a model faithfully captures a real situation.
 
-**Code Verified** — yes for the supplied sources. **Content Reviewed** — pending independent review.
+**Code Verified** — yes for all six sections and the formal test. **Content Reviewed** — pending one independent review of the complete chapter.
 
 [Part I](../part-01/index.md) · [Curriculum](../curriculum.md)

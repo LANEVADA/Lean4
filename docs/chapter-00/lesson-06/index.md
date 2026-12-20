@@ -36,9 +36,15 @@ The annotation after the parameter of `twice` specifies the result type. The eva
 
 ## Counterexample and misconception
 
-Do these two theorems characterize doubling uniquely? Consider $Z(n)=0$ for every natural input. It sends zero to zero and sends equal inputs to equal outputs. Yet $Z(3)=0$ while $D(3)=6$. The two proved properties are necessary consequences of the intended definition, but together they are too weak to identify it.
+Do the boundary and consistency theorems characterize doubling uniquely? Consider $Z(n)=0$ for every natural input. It sends zero to zero and sends equal inputs to equal outputs. Yet $Z(3)=0$ while $D(3)=6$. The two proved properties are necessary consequences of the intended definition, but together they are too weak to identify it.
 
 The converse of congruence also needs care. From $Z(1)=Z(2)$ we cannot infer $1=2$. A function that permits this reverse inference for every pair is called injective. We have made no such claim in the checked example.
+
+## Strengthen the specification
+
+Suppose another team supplies a candidate function $F$. A direct specification of the tray count is $F(n)=n+n$ for every natural number $n$. Unlike the two earlier properties, this fixes the answer at every input. The constant-zero counter fails already at $n=1$. For our implementation, unfold `twice n` once and the goal becomes $n+n=n+n$. That is the entire proof of `twiceSpec` in the example above.
+
+This argument checks the model. It cannot determine whether the two physical trays actually hold equal counts. That assumption came from the problem description.
 
 **Takeaway.** Write down what the function computes, what each proof guarantees, and a wrong implementation that would still pass a weak test.
 

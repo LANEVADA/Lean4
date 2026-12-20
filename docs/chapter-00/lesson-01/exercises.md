@@ -8,7 +8,7 @@
 
 ## Formal target
 
-The declaration below names a proposition. In a scratch file, import `Lean4Academy.Chapter00.Lesson01.Exercises` and open `Lean4Academy.Chapter00.Lesson01`. Write a complete proof of `task` before reading the answer.
+Run `lake build Lean4Academy.Chapter00.Lesson01.Exercises` from the repository root. The declaration below names a proposition. In a scratch file, import `Lean4Academy.Chapter00.Lesson01.Exercises` and open `Lean4Academy.Chapter00.Lesson01`. Write a complete proof of `task` before reading the answer. See the [scratch-file instructions](../index.md#try-a-proof-on-your-own) for the first steps.
 
 ```lean4
 --8<-- "Chapter00/Lesson01/Exercises.lean"
