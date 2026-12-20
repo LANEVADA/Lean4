@@ -2,6 +2,8 @@
 
 Chapter numbers run across all four parts. Entries are planned, with no lesson completion implied.
 
+[Chapter 00 — Introduction to Lean and Formal Mathematics](docs/chapter-00/index.md)
+
 ## Part I — Foundations
 
 - [01 · Lean4 Language Fundamentals](docs/part-01/chapter-01/index.md)

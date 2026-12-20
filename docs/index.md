@@ -6,6 +6,7 @@ The course pairs mathematical derivations with checked Lean proofs. The curricul
 
 ## Curriculum
 
+- [Chapter 00 — Introduction to Lean and Formal Mathematics](chapter-00/index.md)
 - [Part I — Foundations](part-01/index.md) · Chapters 1–4
 - [Part II — Proof Engineering](part-02/index.md) · Chapters 5–7
 - [Part III — Mathematical Formalization](part-03/index.md) · Chapters 8–10

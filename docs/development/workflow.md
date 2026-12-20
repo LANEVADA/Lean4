@@ -6,4 +6,8 @@
 4. Review the complete diff, including new files. Inspect the staged snapshot for secrets, generated outputs and unnecessary binaries. Commit only the finished, checked batch on develop. Push only with explicit confirmation of the repository URL, visibility and authorization. Verify the remote revision.
 5. ChatGPT independently reviews the GitHub commit. The human reviewer decides approval, including mathematical and pedagogical sign-off. Wait for the next approved batch. Merging and site deployment require separate authorization.
 
+## Continuous integration
+
+GitHub Actions CI is planned for the next quality-assurance batch. No workflows are implemented yet. Run the [verification checks](verification-policy.md) locally before committing.
+
 See the [Batch A report](reports/batch-a.md), [lesson template](lesson-template.md) and [path conventions](architecture.md).

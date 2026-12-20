@@ -38,6 +38,7 @@ nav:
       - Prerequisites: prerequisites.md
       - Installation: installation.md
       - Conventions: conventions.md
+  - Chapter 00 — Introduction to Lean and Formal Mathematics: chapter-00/index.md
   - Part I — Foundations:
       - part-01/index.md
       - 01 · Lean4 Language Fundamentals: part-01/chapter-01/index.md
