@@ -106,7 +106,42 @@ nav:
               - Solutions: part-01/chapter-01/lesson-08/solutions.md
           - Mastery test: part-01/chapter-01/test.md
           - Test solutions: part-01/chapter-01/test-solutions.md
-      - Chapter 02 — Dependent Type Theory: part-01/chapter-02/index.md
+      - Chapter 02 — Dependent Type Theory:
+          - part-01/chapter-02/index.md
+          - 2.1 Simply Typed Lambda Calculus:
+              - part-01/chapter-02/lesson-01/index.md
+              - Exercises: part-01/chapter-02/lesson-01/exercises.md
+              - Solutions: part-01/chapter-02/lesson-01/solutions.md
+          - 2.2 Dependent Types:
+              - part-01/chapter-02/lesson-02/index.md
+              - Exercises: part-01/chapter-02/lesson-02/exercises.md
+              - Solutions: part-01/chapter-02/lesson-02/solutions.md
+          - 2.3 Π-types and Dependent Functions:
+              - part-01/chapter-02/lesson-03/index.md
+              - Exercises: part-01/chapter-02/lesson-03/exercises.md
+              - Solutions: part-01/chapter-02/lesson-03/solutions.md
+          - 2.4 Σ-types and Dependent Pairs:
+              - part-01/chapter-02/lesson-04/index.md
+              - Exercises: part-01/chapter-02/lesson-04/exercises.md
+              - Solutions: part-01/chapter-02/lesson-04/solutions.md
+          - 2.5 Inductive Types and Their Eliminators:
+              - part-01/chapter-02/lesson-05/index.md
+              - Exercises: part-01/chapter-02/lesson-05/exercises.md
+              - Solutions: part-01/chapter-02/lesson-05/solutions.md
+          - 2.6 Universes and Universe Hierarchy:
+              - part-01/chapter-02/lesson-06/index.md
+              - Exercises: part-01/chapter-02/lesson-06/exercises.md
+              - Solutions: part-01/chapter-02/lesson-06/solutions.md
+          - 2.7 Polymorphism and Higher-order Types:
+              - part-01/chapter-02/lesson-07/index.md
+              - Exercises: part-01/chapter-02/lesson-07/exercises.md
+              - Solutions: part-01/chapter-02/lesson-07/solutions.md
+          - 2.8 Type Inference and Typing Judgments:
+              - part-01/chapter-02/lesson-08/index.md
+              - Exercises: part-01/chapter-02/lesson-08/exercises.md
+              - Solutions: part-01/chapter-02/lesson-08/solutions.md
+          - Mastery test: part-01/chapter-02/test.md
+          - Test solutions: part-01/chapter-02/test-solutions.md
       - Chapter 03 — Mathematical Logic and Curry–Howard: part-01/chapter-03/index.md
       - Chapter 04 — Proof Terms and the Lean Kernel: part-01/chapter-04/index.md
   - Part II — Proof Engineering and Mathematical Structures:

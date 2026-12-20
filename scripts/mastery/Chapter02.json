@@ -1,0 +1,9 @@
+{
+  "questions": ["1", "2", "3", "4", "5", "6", "7", "8"],
+  "open": ["Lean4Academy.Part01.Chapter02.Assessment"],
+  "lean": {
+    "3": ["def initial (c : Channel) : Reading c", "theorem initialOK : initialSpec initial"],
+    "4": ["def save (f : Selector) (c : Channel) : Sigma Reading", "theorem saveOK : storeSpec save"],
+    "8": ["def fetch (p : Sigma Reading) : Reading p.1", "theorem fetchOK : fetchSpec fetch"]
+  }
+}

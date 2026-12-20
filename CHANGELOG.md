@@ -1,5 +1,10 @@
 # Changelog
 
+## Chapter 02 — Dependent Type Theory
+
+- Added eight sections with worked derivations, 24 graded exercises, separate answers and an eight-item mastery test.
+- Added blank student templates and [chapter verification instructions](Lean4Academy/Part01/Chapter02/README.md). Independent academic review is pending.
+
 ## Chapter 01 — Lean 4 Language Fundamentals
 
 - Added eight lessons, 24 exercises, separate solutions and an eight-item mastery test with three programming tasks.
