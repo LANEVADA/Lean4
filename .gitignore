@@ -1,0 +1,40 @@
+# Lake maintains dependency checkouts and builds here.
+# Keep lean-toolchain, lakefile.toml and lake-manifest.json in Git.
+/.lake/
+
+# Python environments and caches. Keep requirements.in and requirements.txt.
+/.venv/
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# MkDocs output. Keep docs/, mkdocs.yml and all Lean4Academy/ sources.
+/site/
+/.cache/plugin/
+
+# Private local settings and credentials. Keep sanitized examples.
+.env
+.env.*
+!.env.example
+.envrc.local
+/.aws/
+/.secrets/
+/credentials.json
+/.codex/auth.json
+/.codex/*.local.toml
+/id_rsa
+/id_ed25519
+
+# Shared editor settings, AGENTS.md and .agents/skills/ remain visible.
+/.vscode/*.log
+/.vscode/*.local.json
+/.idea/workspace.xml
+/.idea/shelf/
+*~
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
