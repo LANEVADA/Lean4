@@ -1,0 +1,67 @@
+site_name: Lean4 Academy
+site_description: A theory-first course in Lean 4, dependent type theory and mathematical formalization.
+theme:
+  name: material
+  features: [navigation.indexes, navigation.top, content.code.copy, search.highlight]
+  palette:
+    - scheme: default
+      toggle: {icon: material/weather-night, name: Dark mode}
+    - scheme: slate
+      toggle: {icon: material/weather-sunny, name: Light mode}
+plugins: [search]
+validation:
+  links:
+    anchors: warn
+    unrecognized_links: warn
+markdown_extensions:
+  - admonition
+  - footnotes
+  - tables
+  - pymdownx.details
+  - pymdownx.highlight
+  - pymdownx.superfences
+  - pymdownx.inlinehilite
+  - pymdownx.arithmatex:
+      generic: true
+  - pymdownx.snippets:
+      base_path: [Lean4Academy]
+      restrict_base_path: true
+      check_paths: true
+extra_javascript:
+  - assets/javascripts/mathjax.js
+  - https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-mml-chtml.js
+extra_css: [assets/stylesheets/extra.css]
+nav:
+  - Home: index.md
+  - Getting started:
+      - Preface: preface.md
+      - Prerequisites: prerequisites.md
+      - Installation: installation.md
+      - Conventions: conventions.md
+  - Part I — Foundations:
+      - part-01/index.md
+      - 01 · Lean4 Language Fundamentals: part-01/chapter-01/index.md
+      - 02 · Type Theory: part-01/chapter-02/index.md
+      - 03 · Logic and Curry–Howard: part-01/chapter-03/index.md
+      - 04 · Proof Terms and the Lean Kernel: part-01/chapter-04/index.md
+  - Part II — Proof Engineering:
+      - part-02/index.md
+      - 05 · Tactic System: part-02/chapter-05/index.md
+      - 06 · Induction and Recursion: part-02/chapter-06/index.md
+      - 07 · Structures, Typeclasses and Mathlib: part-02/chapter-07/index.md
+  - Part III — Mathematical Formalization:
+      - part-03/index.md
+      - 08 · Abstract Algebra and Linear Algebra: part-03/chapter-08/index.md
+      - 09 · Real Analysis and Topology: part-03/chapter-09/index.md
+      - 10 · Advanced Geometry and Analysis: part-03/chapter-10/index.md
+  - Part IV — Advanced Lean:
+      - part-04/index.md
+      - 11 · Metaprogramming: part-04/chapter-11/index.md
+      - 12 · Formal Verification and Research Projects: part-04/chapter-12/index.md
+  - Appendices: appendices/index.md
+  - References: references/index.md
+  - Development:
+      - Architecture: development/architecture.md
+      - Workflow: development/workflow.md
+      - Verification policy: development/verification-policy.md
+      - Lesson template: development/lesson-template.md
