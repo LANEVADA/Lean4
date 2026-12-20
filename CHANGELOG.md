@@ -1,5 +1,10 @@
 # Changelog
 
+## Chapter 01 — Lean 4 Language Fundamentals
+
+- Added eight lessons, 24 exercises, separate solutions and an eight-item mastery test with three programming tasks.
+- Added student templates and support for explicit parameters in template signatures. See the [chapter guide](Lean4Academy/Part01/Chapter01/README.md) for reproduction commands and review status.
+
 ## Chapter 00 — Consolidated review edition
 
 - Clarified the six sections and added a checked specification for doubling and an observed type mismatch for debugging practice.

@@ -74,7 +74,7 @@ def render(root, number):
                 raise ValueError(f"{chapter}: no declarations for {key}")
             lean.append("/-\n" + prompt + "\n-/")
             for signature in formal[key]:
-                decl = re.fullmatch(r"(?:def|theorem) (\w+) : ([^\n]+)", signature)
+                decl = re.fullmatch(r"(?:def|theorem) (\w+)(?: \(\w+ : [\w →]+\))* : ([^\n]+)", signature)
                 if not decl or ":=" in signature:
                     raise ValueError(f"{chapter}: expected a bare signature")
                 lean.append(f"-- TODO {key}\n{signature} := ?todo_{decl[1]}")
