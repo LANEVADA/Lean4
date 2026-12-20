@@ -280,4 +280,3 @@ Topics: formal specifications, program correctness, invariants, termination, ver
 9. Maintain separate Code Verified and Content Reviewed statuses.
 10. All chapters require exercises, solutions and comprehensive tests.
 11. Preserve all existing chapter numbering and section numbering.
-12. Do not generate substantive lessons in this curriculum-freezing batch.
