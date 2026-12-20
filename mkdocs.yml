@@ -38,27 +38,28 @@ nav:
       - Prerequisites: prerequisites.md
       - Installation: installation.md
       - Conventions: conventions.md
-  - Chapter 00 — Introduction to Lean and Formal Mathematics: chapter-00/index.md
-  - Part I — Foundations:
+  - Curriculum: curriculum.md
+  - Part I — Foundations of Lean and Type Theory:
       - part-01/index.md
-      - 01 · Lean4 Language Fundamentals: part-01/chapter-01/index.md
-      - 02 · Type Theory: part-01/chapter-02/index.md
-      - 03 · Logic and Curry–Howard: part-01/chapter-03/index.md
-      - 04 · Proof Terms and the Lean Kernel: part-01/chapter-04/index.md
-  - Part II — Proof Engineering:
+      - Chapter 00 — Introduction to Formal Mathematics: chapter-00/index.md
+      - Chapter 01 — Lean 4 Language Fundamentals: part-01/chapter-01/index.md
+      - Chapter 02 — Dependent Type Theory: part-01/chapter-02/index.md
+      - Chapter 03 — Mathematical Logic and Curry–Howard: part-01/chapter-03/index.md
+      - Chapter 04 — Proof Terms and the Lean Kernel: part-01/chapter-04/index.md
+  - Part II — Proof Engineering and Mathematical Structures:
       - part-02/index.md
-      - 05 · Tactic System: part-02/chapter-05/index.md
-      - 06 · Induction and Recursion: part-02/chapter-06/index.md
-      - 07 · Structures, Typeclasses and Mathlib: part-02/chapter-07/index.md
+      - Chapter 05 — Tactics and Interactive Proving: part-02/chapter-05/index.md
+      - Chapter 06 — Induction, Recursion and Data Types: part-02/chapter-06/index.md
+      - Chapter 07 — Structures, Typeclasses and Mathlib: part-02/chapter-07/index.md
   - Part III — Mathematical Formalization:
       - part-03/index.md
-      - 08 · Abstract Algebra and Linear Algebra: part-03/chapter-08/index.md
-      - 09 · Real Analysis and Topology: part-03/chapter-09/index.md
-      - 10 · Advanced Geometry and Analysis: part-03/chapter-10/index.md
-  - Part IV — Advanced Lean:
+      - Chapter 08 — Abstract Algebra and Linear Algebra: part-03/chapter-08/index.md
+      - Chapter 09 — Real Analysis and Topology: part-03/chapter-09/index.md
+      - Chapter 10 — Advanced Geometry, Analysis and Spectral Theory: part-03/chapter-10/index.md
+  - Part IV — Advanced Lean and Formal Verification:
       - part-04/index.md
-      - 11 · Metaprogramming: part-04/chapter-11/index.md
-      - 12 · Formal Verification and Research Projects: part-04/chapter-12/index.md
+      - Chapter 11 — Lean Metaprogramming and Automation: part-04/chapter-11/index.md
+      - Chapter 12 — Formal Verification and Research Projects: part-04/chapter-12/index.md
   - Appendices: appendices/index.md
   - References: references/index.md
   - Development:

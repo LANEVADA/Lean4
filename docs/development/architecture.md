@@ -2,7 +2,7 @@
 
 Lake manages the Lean library and pinned Mathlib sources. MkDocs renders Markdown from docs into site. Keep generated .lake, .venv and site directories local. The root AGENTS.md governs authority and review.
 
-[Chapter 00](../chapter-00/index.md) precedes the four parts. Its standalone directories are `docs/chapter-00/` and `Lean4Academy/Chapter00/`. Chapters 01–12 follow the layout below.
+[Chapter 00](../chapter-00/index.md) opens Part I. Its standalone directories are `docs/chapter-00/` and `Lean4Academy/Chapter00/`. Chapters 01–12 follow the layout below.
 
 | Purpose | Markdown under docs | Lean under Lean4Academy |
 | --- | --- | --- |

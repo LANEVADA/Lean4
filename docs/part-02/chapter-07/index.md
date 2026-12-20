@@ -1,5 +1,5 @@
-# 07 · Structures, Typeclasses and Mathlib
+# Chapter 07 — Structures, Typeclasses and Mathlib
 
 Planned. No lessons have been published.
 
-[Return to Part II — Proof Engineering](../index.md)
+[Return to Part II — Proof Engineering and Mathematical Structures](../index.md)

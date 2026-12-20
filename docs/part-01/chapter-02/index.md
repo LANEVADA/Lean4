@@ -1,5 +1,5 @@
-# 02 · Type Theory
+# Chapter 02 — Dependent Type Theory
 
 Planned. No lessons have been published.
 
-[Return to Part I — Foundations](../index.md)
+[Return to Part I — Foundations of Lean and Type Theory](../index.md)

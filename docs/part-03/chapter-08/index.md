@@ -1,4 +1,4 @@
-# 08 · Abstract Algebra and Linear Algebra
+# Chapter 08 — Abstract Algebra and Linear Algebra
 
 Planned. No lessons have been published.
 

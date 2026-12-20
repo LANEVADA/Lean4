@@ -1,5 +1,11 @@
 # Changelog
 
+## Curriculum v1.0 — Approved scope and sequence
+
+- Freeze the approved section numbers, titles, mathematical targets and global requirements in CURRICULUM.md and its website copy. Document Chapter 10 prerequisites and parallel study paths.
+- Place Chapter 00 in Part I and synchronize the four part titles and thirteen chapter titles across the curriculum, website and navigation.
+- Record independent derivation, subsequent Mathlib comparison, mastery and review requirements.
+
 ## Batch A refinement
 
 - Added a standalone [Chapter 00 placeholder](docs/chapter-00/index.md) before Part I. Chapters 01–12 retain their numbering.

@@ -23,6 +23,12 @@ Work on develop. Reserve main for stable work reviewed at the exact revision. Ne
 5. Push only to the existing GitHub remote after the user explicitly confirms its URL, repository visibility and push authorization. Verify the destination matches, then push develop explicitly without force. Never infer permission from a configured remote. Do not publish anything else.
 6. After a push verify the remote develop revision. Report repository URL, branch, full commit hash and link, changed files, builds and tests, known issues and recommended independent review points. Keep human sign-off separate from ChatGPT findings and automated evidence.
 
+## Curriculum authority
+
+CURRICULUM.md is the single authoritative curriculum source. Codex implements approved decisions and must never independently redesign the curriculum. Do not rename, merge, remove or renumber chapters or sections without explicit approval. Keep docs/curriculum.md, navigation and placeholders synchronized with the source. Provide exercises, separate solutions and comprehensive tests for every chapter. Require completion of exercises and tests before advancing. Give precise assumptions, examples and appropriate counterexamples for important definitions.
+
+State precise assumptions and derive important mathematical claims from definitions and established foundational results. During independent derivation do not use the corresponding Mathlib theorem, even indirectly. After independent formalization, compare Mathlib definitions, statements and proof architecture. Label library reuse separately. Compile and formally audit all Lean code. Never use sorry, admit or unauthorized axioms in completed solutions. Every substantive lesson requires independent mathematical review. Code Verified and Content Reviewed remain independent.
+
 ## Reproducibility and proof integrity
 
 Keep leanprover/lean4:v4.37.1 and Mathlib v4.37.1 at 58f6e1abecd1dd1ec62c854c5c1d0aa266502bcf. Preserve lean-toolchain, lakefile.toml and lake-manifest.json. Do not run lake update during normal builds. Use the pinned binaries and project-local .venv. Keep generated builds, caches and virtual environments out of version control.

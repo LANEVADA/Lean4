@@ -1,6 +1,6 @@
-# Part IV — Advanced Lean
+# Part IV — Advanced Lean and Formal Verification
 
 Planned chapters
 
-- [11 · Metaprogramming](chapter-11/index.md)
-- [12 · Formal Verification and Research Projects](chapter-12/index.md)
+- [Chapter 11 — Lean Metaprogramming and Automation](chapter-11/index.md)
+- [Chapter 12 — Formal Verification and Research Projects](chapter-12/index.md)
